@@ -335,7 +335,7 @@ stats_function <- function(f_pbp = pbp,
                  <img src=\"https://github.com/Josephhero/Jefe-Logo/raw/main/Jefe%%20Logo%%20Skyline.png\" style=\"height:35px;\">
                </div>
                <div style=\"display: table-cell;vertical-align: middle;text-align: right; font-size: 0.9em;\">
-                 Data: nflverse.com & ESPN via {espnscrapeR}<br>Updated: %s
+                 Data: nflverse.com<br>Updated: %s
                </div>
              </div>
            </div>", 
