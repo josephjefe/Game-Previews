@@ -25,6 +25,7 @@ jobs:
             any::nflfastR
             any::nflreadr
             any::nflplotR
+            any::nflseedR
             any::ggplot2
             any::shadowtext
             any::ggimage
